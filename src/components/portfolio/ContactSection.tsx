@@ -5,27 +5,16 @@ const ContactSection = () => {
     {
       icon: Mail,
       title: "Email",
-      value: "hello@yourname.com",
-      href: "mailto:hello@yourname.com"
+      value: "satyanovario054@gmail.com",
+      href: "mailto:satyanovario054@gmail.com"
     },
     {
       icon: Github,
       title: "GitHub",
-      value: "@yourhandle",
-      href: "https://github.com/yourhandle"
+      value: "@Bondzo",
+      href: ""
     },
-    {
-      icon: Linkedin,
-      title: "LinkedIn", 
-      value: "/in/yourname",
-      href: "https://linkedin.com/in/yourname"
-    },
-    {
-      icon: Twitter,
-      title: "Twitter",
-      value: "@yourhandle",
-      href: "https://twitter.com/yourhandle"
-    }
+    
   ];
 
   return (
@@ -37,7 +26,7 @@ const ContactSection = () => {
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
             Ready to add a new card to your project collection? 
-            Let's collaborate and create something amazing together.
+            Let’s connect and build something amazing together!
           </p>
         </div>
 
@@ -129,8 +118,7 @@ const ContactSection = () => {
         {/* Location */}
         <div className="text-center mt-12">
           <div className="flex items-center justify-center gap-2 text-muted-foreground">
-            <MapPin className="w-5 h-5" />
-            <span>Based in Your City, Country</span>
+            <span>© 2025 Satya Novario. All rights reserved.</span>
           </div>
         </div>
       </div>

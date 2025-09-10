@@ -23,17 +23,17 @@ const HeroSection = () => {
           <div className="flex items-center justify-center mb-6">
             <Sparkles className="w-8 h-8 text-primary mr-3 animate-spin" style={{animationDuration: '3s'}} />
             <span className="text-sm font-medium text-muted-foreground tracking-wider uppercase">
-              Portfolio Collection
+              Welcome to my Portofolio
             </span>
             <Sparkles className="w-8 h-8 text-primary ml-3 animate-spin" style={{animationDuration: '3s'}} />
           </div>
           
           <h1 className="hero-title text-6xl md:text-8xl font-bold mb-6 glow-text">
-            Your Name
+            Satya Novario
           </h1>
           
           <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
-            Full Stack Developer & UI/UX Designer
+            Frontend Developer & UI/UX Designer
           </p>
           
           <div className="flex items-center justify-center gap-2 mb-12">

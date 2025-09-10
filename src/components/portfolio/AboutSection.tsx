@@ -6,13 +6,13 @@ const AboutSection = () => {
       icon: Code,
       title: "Frontend Development",
       description: "React, TypeScript, Next.js, Tailwind CSS",
-      level: 90
+      level: 78
     },
     {
       icon: Rocket,
       title: "Backend Development", 
       description: "Node.js, Python, PostgreSQL, APIs",
-      level: 85
+      level: 37
     },
     {
       icon: Palette,
@@ -24,7 +24,7 @@ const AboutSection = () => {
       icon: Users,
       title: "Team Collaboration",
       description: "Git, Agile, Code Review, Mentoring",
-      level: 95
+      level: 78
     }
   ];
 
@@ -36,8 +36,8 @@ const AboutSection = () => {
             About Me
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            I'm a passionate developer who loves creating digital experiences that combine 
-            beautiful design with powerful functionality. Each project is a new card in my collection.
+            Hallo Saya Satya Novario, siswa SMKN 2 yang sedang fokus di bidang Frontend Development dengan React, TypeScript, Next.js, dan Tailwind CSS.  
+            Saat ini saya juga dalam proses belajar Backend Development untuk menjadi Full-Stack Developer.
           </p>
         </div>
 
@@ -82,8 +82,7 @@ const AboutSection = () => {
         {/* Personal Statement */}
         <div className="card-gatcha p-8 text-center">
           <blockquote className="text-lg italic text-muted-foreground leading-relaxed">
-            "Every line of code is a brushstroke, every component a building block, 
-            and every project a masterpiece waiting to be discovered."
+            “Code is more than syntax; it’s the art of building meaningful solutions.”
           </blockquote>
           <cite className="text-primary font-medium mt-4 block">— My Development Philosophy</cite>
         </div>
